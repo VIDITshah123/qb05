@@ -4,7 +4,7 @@
  * - requireFeature: checks a backend feature toggle is enabled
  */
 
-const { dbMethods } = require('../modules/database/backend');
+const { dbMethods } = require('../../modules/database/backend');
 
 /**
  * requirePermission
